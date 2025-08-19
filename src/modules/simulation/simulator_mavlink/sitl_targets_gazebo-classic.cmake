@@ -189,7 +189,7 @@ if(gazebo_FOUND)
 					endif()
 
 					add_custom_target(${_targ_name}
-						COMMAND ${PX4_SOURCE_DIR}/Tools/simulation/gazebo-classic/sitl_run.sh $<TARGET_FILE:px4> ${debugger} ${model} ${world} ${PX4_SOURCE_DIR} ${PX4_BINARY_DIR}
+						COMMAND echo "${PX4_SOURCE_DIR}/Tools/simulation/gazebo-classic/sitl_run.sh $<TARGET_FILE:px4> ${debugger} ${model} ${world} ${PX4_SOURCE_DIR} ${PX4_BINARY_DIR}"
 						WORKING_DIRECTORY ${SITL_WORKING_DIR}
 						USES_TERMINAL
 						DEPENDS px4 sitl_gazebo-classic
@@ -218,7 +218,7 @@ if(gazebo_FOUND)
 					endif()
 
 					add_custom_target(${_targ_name}
-						COMMAND ${PX4_SOURCE_DIR}/Tools/simulation/gazebo-classic/sitl_run.sh $<TARGET_FILE:px4> ${debugger} ${model} ${world} ${PX4_SOURCE_DIR} ${PX4_BINARY_DIR}
+						COMMAND echo "${PX4_SOURCE_DIR}/Tools/simulation/gazebo-classic/sitl_run.sh $<TARGET_FILE:px4> ${debugger} ${model} ${world} ${PX4_SOURCE_DIR} ${PX4_BINARY_DIR}"
 						WORKING_DIRECTORY ${SITL_WORKING_DIR}
 						USES_TERMINAL
 						DEPENDS px4 sitl_gazebo-classic
